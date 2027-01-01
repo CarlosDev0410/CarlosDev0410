@@ -4,7 +4,7 @@
 
 **`Desenvolvedor Fullstack Junior`**
 
-Me chamo Carlos Eduardo, Sou natural do Rio de Janeiro. Formado em Análise e Desenvolvimento de Sistemas. Sou apaixonado por tecnologia e inovação. Estudante de desenvolvimento web moderno, sempre buscando aprender novas tecnologias e criar soluções eficientes que impactam positivamente a vida das pessoas.
+Me chamo Carlos Eduardo, Sou natural do Rio de Janeiro. Formado em Análise e Desenvolvimento de Sistemas. Sou apaixonado por tecnologia e inovação. Sempre buscando aprender novas tecnologias e criar soluções eficientes que impactam positivamente a vida das pessoas.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/carlos-eduardo-souza-dev-jr">
