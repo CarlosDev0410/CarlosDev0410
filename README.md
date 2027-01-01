@@ -2,7 +2,7 @@
 
 # 👨‍💻 Carlos Eduardo de Souza
 
-**`Desenvolvedor Fullstack Junior`**
+**`Desenvolvedor Fullstack`**
 
 Me chamo Carlos Eduardo, Sou natural do Rio de Janeiro. Formado em Análise e Desenvolvimento de Sistemas. Sou apaixonado por tecnologia e inovação. Sempre buscando aprender novas tecnologias e criar soluções eficientes que impactam positivamente a vida das pessoas.
 
